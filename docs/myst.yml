@@ -7,7 +7,7 @@ project:
     - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
   toc:
     - file: index.md
-    - file: skills.md
+    - file: list.md
     - file: contributing.md
 site:
   template: book-theme
