@@ -21,3 +21,11 @@ npx skills add responsible-genai-hackweek/skills --skill hello-skill
 ## Contribute a skill
 
 See [how to contribute a skill](contributing.md).
+
+## How this site is built
+
+This site is built with the [MyST Engine](https://mystmd.org/).
+The source is in `docs/`, configured via `docs/myst.yml`, and it uses a small plugin ([`docs/plugins/skills-listing.mjs`](plugins/skills-listing.mjs)) to auto-generate the [skills list](list.md) from the `skills/` folder.
+
+To preview it locally, run `nox -s docs:live`.
+It's deployed to GitHub Pages on push to `main` via [`.github/workflows/deploy.yml`](https://github.com/responsible-genai-hackweek/skills/blob/main/.github/workflows/deploy.yml).
