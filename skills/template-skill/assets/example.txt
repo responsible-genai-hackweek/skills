@@ -1,2 +1,3 @@
-This is a template file a skill might copy into its output (e.g. a
-boilerplate config or document), rather than read into context.
+Dear {{name}},
+
+{{greeting}}

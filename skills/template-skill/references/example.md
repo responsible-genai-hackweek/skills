@@ -1,5 +1,5 @@
-# Example reference
+# Greeting card style guide
 
-Put longer background, API details, or edge cases here. SKILL.md should
-point to this file rather than including all of it, so Claude only loads
-it when the task actually needs it.
+- Keep the card to one or two sentences.
+- Warm and informal tone, no corporate phrasing.
+- Always end with an exclamation point.
