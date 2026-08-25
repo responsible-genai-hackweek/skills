@@ -2,6 +2,8 @@
 
 This repo is a collection of skills for AI agents, built for the [responsible-genai-hackweek](https://github.com/responsible-genai-hackweek/responsible-genai-hackweek). Skills follow the [AgentSkills spec](https://agentskills.io/specification): each skill is a folder with a `SKILL.md` file describing what it does and when an agent should use it.
 
+See the [list of skills](skills.md) in this repo.
+
 ## Install a skill
 
 Install skills from this repo with [`skills`](https://www.npmjs.com/package/skills):
