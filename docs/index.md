@@ -18,5 +18,6 @@ Pass `--skill <name>` to install a single skill instead of all of them. For exam
 npx skills add responsible-genai-hackweek/skills --skill hello-skill
 ```
 
-```{include} ../CONTRIBUTING.md
-```
+## Contribute a skill
+
+See [how to contribute a skill](contributing.md).
