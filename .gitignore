@@ -1,2 +1,4 @@
 _build
 __pycache__
+# Ignoring this because it feels heavy for a simple demo repository
+skills-lock.json
