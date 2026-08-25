@@ -1,0 +1,12 @@
+version: 1
+project:
+  title: Responsible GenAI Hackweek Skills
+  github: https://github.com/responsible-genai-hackweek/skills
+  toc:
+    - file: index.md
+site:
+  template: book-theme
+  title: Responsible GenAI Hackweek Skills
+  options:
+    logo: https://raw.githubusercontent.com/responsible-genai-hackweek/responsible-genai-hackweek/main/book/logo.png
+    logo_text: Responsible GenAI Hackweek Skills
