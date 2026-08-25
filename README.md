@@ -4,7 +4,7 @@ This issue has the context for this project's goals: https://github.com/responsi
 
 ## Where skills are located
 
-The `skills/` folder has all the skills in this repo. They follow the [AgentSkills spec](https://agentskills.io/specification).
+The [`skills/`](https://github.com/responsible-genai-hackweek/skills/tree/main/skills) folder has all the skills in this repo. They follow the [AgentSkills spec](https://agentskills.io/specification).
 
 ## Add your own
 
